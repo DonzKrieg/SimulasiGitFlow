@@ -17,11 +17,11 @@ public class HeavyDutyTruck extends Vehicle {
         super(plateNumber, capacity); 
         this.fuelConsumption = fuelConsumption; 
         this.distance = distance; 
-        this.maintenanceCost = maintenanceCost;
+        this.maintenanceCost = maintenanceCost; 
     } 
 
     @Override 
-    public void calculateOperationalCost() { 
+    public double calculateOperationalCost() { 
         return (fuelConsumption * distance * 1.5) + maintenanceCost; // 1.5 sebagai biaya bahan bakar per liter, ditambah biaya perawatan 
     } 
 }
